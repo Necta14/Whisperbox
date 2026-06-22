@@ -1,0 +1,20 @@
+# =====================================================================
+#  Transcriber Whisper Modern - runtime dependencies (pinned floors)
+#  Installed into the portable venv by scripts\install.bat
+# =====================================================================
+
+# --- UI (native Windows 11 Fluent / Mica) ---
+PySide6>=6.6,<6.9
+PySide6-Fluent-Widgets[full]>=1.5      # qfluentwidgets: Mica, acrylic, dark/light
+
+# --- Inference engines ---
+faster-whisper>=1.0                    # CTranslate2 CPU int8  (DEFAULT engine)
+onnxruntime-directml>=1.17             # DirectML EP (Intel Iris Xe GPU) + CPU EP
+optimum>=1.17                          # ORTModelForSpeechSeq2Seq (ONNX Whisper inference)
+transformers>=4.38                     # WhisperProcessor / tokenizer for the ONNX path
+huggingface_hub>=0.23                  # optional model download helper
+
+# --- Numerics / assets / platform glue ---
+numpy>=1.24
+Pillow>=10.0                           # assemble multi-size .ico from rendered PNGs
+pywin32>=306 ; sys_platform == "win32" # DWM Mica fallback + shell shortcut creation

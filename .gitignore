@@ -1,0 +1,31 @@
+# Portable runtime (downloaded by install.bat) - never commit
+runtime/
+*.lnk
+Launcher.exe
+launcher_error.log
+
+# Build tooling (Inno Setup portable) and installer output
+tools/
+installer/
+
+# User data / runtime scratch
+models/
+output/
+logs/
+cache/
+config.json
+*.log
+
+# Generated raster assets (SVG is the source of truth)
+assets/icon.ico
+assets/icon_*.png
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/

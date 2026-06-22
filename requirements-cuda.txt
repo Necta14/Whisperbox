@@ -1,0 +1,10 @@
+# =====================================================================
+#  OPTIONAL - NVIDIA GPU acceleration for the Faster-Whisper engine
+#  (device = "NVIDIA (CUDA)" in Settings). Requires an NVIDIA GPU.
+#  CTranslate2 (faster-whisper) needs the CUDA 12 cuBLAS + cuDNN 9 libs.
+#  Install on an NVIDIA machine:
+#    runtime\python\python.exe -m pip install -r requirements-cuda.txt
+#  AMD discrete GPUs don't need this - use the DirectML device instead.
+# =====================================================================
+nvidia-cublas-cu12
+nvidia-cudnn-cu12>=9.0,<10
